@@ -1,0 +1,53 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs,array,amssymb,graphicx,tabularx,caption,ragged2e,placeins,adjustbox,float}
+\providecommand{\citet}[1]{Patterson, Buchanan and Turino (2025)}
+\providecommand{\cpverified}[1]{}
+\begin{document}
+\title{Supplement: tables and figures from the used sessions that are not in the paper}
+\author{Patterson, Buchanan and Moradpoor}
+\maketitle
+These tables and figures were made from the same sessions as the paper's tables (see \texttt{SESSIONS.md}) and are not printed in it.
+The tables the paper does use are in \texttt{tables/used/}.
+
+\section{Exp 1, per-process}
+The Exp 2 table of the same per-process against in-process comparison is identical, so it is shown once here.
+
+\input{tables/unused/exp1_per_process/e2_baseline_table.tex}
+\input{tables/unused/exp1_per_process/e2_patterson_table.tex}
+\input{tables/unused/exp1_per_process/e2_shell_library_table.tex}
+\subsection*{Figures}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/unused/exp1_per_process/e2_time.pdf}
+\caption{Exp 1, per-process: mean time per 1M keys (log axis) by condition and platform. The marker is the mean (total time over total keys). The bar runs from the shortest key to the median 95th-percentile key time.}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/unused/exp1_per_process/e2_rsa_energy.pdf}
+\caption{Exp 1, per-process: energy per 1M keys for the RSA sizes, with P-521, ML-KEM-1024 and ML-DSA-87 for scale. The bars are the 95\,\% interval across repeats. An open marker is a condition that did not converge, or that has a single repeat.}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/unused/exp1_per_process/e2_rsa_time.pdf}
+\caption{Exp 1, per-process: mean time per 1M keys for the RSA sizes, with P-521, ML-KEM-1024 and ML-DSA-87 for scale.}
+\end{figure}
+\FloatBarrier
+\section{Exp 2, in-process}
+\input{tables/unused/exp2_in_process/e2b_baseline_table.tex}
+\input{tables/unused/exp2_in_process/e2b_cross_table.tex}
+\input{tables/unused/exp2_in_process/e2b_floor_table.tex}
+\subsection*{Figures}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/unused/exp2_in_process/e2b_time.pdf}
+\caption{Exp 2, in-process: mean time per 1M keys (log axis) by condition and platform. The marker is the mean. The bar runs from the shortest key to the median 95th-percentile key time.}
+\end{figure}
+\FloatBarrier
+\section{Exp 4, clock sweep: one table per platform}
+\input{tables/unused/exp4_clock_sweep/e2c_Pi5_table.tex}
+\input{tables/unused/exp4_clock_sweep/e2c_CM5_table.tex}
+\input{tables/unused/exp4_clock_sweep/e2c_RISCV_table.tex}
+\input{tables/unused/exp4_clock_sweep/e2c_PC_table.tex}
+\FloatBarrier
+\end{document}
